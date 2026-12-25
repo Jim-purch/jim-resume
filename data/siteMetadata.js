@@ -7,7 +7,7 @@ const siteMetadata = {
     'AI协作 & 全栈数字化产品创造者 - Jim 的个人博客，分享 AI 应用、全栈开发、MCP 生态与企业数字化转型实践',
   language: 'zh-CN',
   theme: 'system', // system, dark or light
-  siteUrl: 'https://jim.aquor.space',
+  siteUrl: 'https://aboutme.aquor.space',
   siteRepo: 'https://github.com/Jim-purch/jim-resume',
   siteLogo: `${process.env.BASE_PATH || ''}/static/images/logo.png`,
   socialBanner: `${process.env.BASE_PATH || ''}/static/images/twitter-card.png`,
